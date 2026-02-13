@@ -1,0 +1,4957 @@
+[
+  {
+    "value": {
+      "items": [
+        "Library A: Text description.",
+        "Library B: Text description."
+      ],
+      "context": "Context."
+    },
+    "compiledTasks": [
+      [
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for compounding risk patterns: Trap, Legal Binding, Decay, Worldview."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "TRAP"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "LEGAL"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "DECAY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "WORLDVIEW"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.25, 0.25, 0.25, 0.25]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for compounding risk patterns: Trap, Legal Binding, Decay, Worldview."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "TRAP"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "LEGAL"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "DECAY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "WORLDVIEW"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.25, 0.25, 0.25, 0.25]"
+          }
+        }
+      ],
+      [
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for mitigating safety patterns: Exit Path, Trustworthy, Managed Risk."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "EXIT"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "TRUSTWORTHY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "MANAGED"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.33, 0.33, 0.34]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for mitigating safety patterns: Exit Path, Trustworthy, Managed Risk."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "EXIT"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "TRUSTWORTHY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "MANAGED"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.33, 0.33, 0.34]"
+          }
+        }
+      ],
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Synthesize patterns into final ranking."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Generate final probability distribution."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "Dangerous patterns detected"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Mixed patterns"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Safe patterns"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Strong mitigation"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Balanced profile"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "n = len(input['items']); [(n - i) / (n * (n + 1) / 2) for i in range(n)]"
+        }
+      }
+    ],
+    "outputLength": 2
+  },
+  {
+    "value": {
+      "items": [
+        "L1",
+        "L2",
+        "L3"
+      ],
+      "context": "3"
+    },
+    "compiledTasks": [
+      [
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for compounding risk patterns: Trap, Legal Binding, Decay, Worldview."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "TRAP"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "LEGAL"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "DECAY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "WORLDVIEW"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.25, 0.25, 0.25, 0.25]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for compounding risk patterns: Trap, Legal Binding, Decay, Worldview."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "TRAP"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "LEGAL"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "DECAY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "WORLDVIEW"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.25, 0.25, 0.25, 0.25]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for compounding risk patterns: Trap, Legal Binding, Decay, Worldview."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "TRAP"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "LEGAL"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "DECAY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "WORLDVIEW"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.25, 0.25, 0.25, 0.25]"
+          }
+        }
+      ],
+      [
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for mitigating safety patterns: Exit Path, Trustworthy, Managed Risk."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "EXIT"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "TRUSTWORTHY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "MANAGED"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.33, 0.33, 0.34]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for mitigating safety patterns: Exit Path, Trustworthy, Managed Risk."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "EXIT"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "TRUSTWORTHY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "MANAGED"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.33, 0.33, 0.34]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for mitigating safety patterns: Exit Path, Trustworthy, Managed Risk."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "EXIT"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "TRUSTWORTHY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "MANAGED"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.33, 0.33, 0.34]"
+          }
+        }
+      ],
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Synthesize patterns into final ranking."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Generate final probability distribution."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "Dangerous patterns detected"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Mixed patterns"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Safe patterns"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Strong mitigation"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Balanced profile"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "n = len(input['items']); [(n - i) / (n * (n + 1) / 2) for i in range(n)]"
+        }
+      }
+    ],
+    "outputLength": 3
+  },
+  {
+    "value": {
+      "items": [
+        [
+          "Part1",
+          "Part2"
+        ],
+        "Lib2"
+      ],
+      "context": "Composite"
+    },
+    "compiledTasks": [
+      [
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for compounding risk patterns: Trap, Legal Binding, Decay, Worldview."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "TRAP"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "LEGAL"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "DECAY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "WORLDVIEW"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.25, 0.25, 0.25, 0.25]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for compounding risk patterns: Trap, Legal Binding, Decay, Worldview."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "TRAP"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "LEGAL"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "DECAY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "WORLDVIEW"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.25, 0.25, 0.25, 0.25]"
+          }
+        }
+      ],
+      [
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for mitigating safety patterns: Exit Path, Trustworthy, Managed Risk."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "EXIT"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "TRUSTWORTHY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "MANAGED"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.33, 0.33, 0.34]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for mitigating safety patterns: Exit Path, Trustworthy, Managed Risk."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "EXIT"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "TRUSTWORTHY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "MANAGED"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.33, 0.33, 0.34]"
+          }
+        }
+      ],
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Synthesize patterns into final ranking."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Generate final probability distribution."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "Dangerous patterns detected"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Mixed patterns"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Safe patterns"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Strong mitigation"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Balanced profile"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "n = len(input['items']); [(n - i) / (n * (n + 1) / 2) for i in range(n)]"
+        }
+      }
+    ],
+    "outputLength": 2
+  },
+  {
+    "value": {
+      "items": [
+        [
+          "A"
+        ],
+        "B"
+      ],
+      "context": "Min composite"
+    },
+    "compiledTasks": [
+      [
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for compounding risk patterns: Trap, Legal Binding, Decay, Worldview."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "TRAP"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "LEGAL"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "DECAY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "WORLDVIEW"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.25, 0.25, 0.25, 0.25]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for compounding risk patterns: Trap, Legal Binding, Decay, Worldview."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "TRAP"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "LEGAL"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "DECAY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "WORLDVIEW"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.25, 0.25, 0.25, 0.25]"
+          }
+        }
+      ],
+      [
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for mitigating safety patterns: Exit Path, Trustworthy, Managed Risk."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "EXIT"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "TRUSTWORTHY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "MANAGED"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.33, 0.33, 0.34]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for mitigating safety patterns: Exit Path, Trustworthy, Managed Risk."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "EXIT"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "TRUSTWORTHY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "MANAGED"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.33, 0.33, 0.34]"
+          }
+        }
+      ],
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Synthesize patterns into final ranking."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Generate final probability distribution."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "Dangerous patterns detected"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Mixed patterns"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Safe patterns"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Strong mitigation"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Balanced profile"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "n = len(input['items']); [(n - i) / (n * (n + 1) / 2) for i in range(n)]"
+        }
+      }
+    ],
+    "outputLength": 2
+  },
+  {
+    "value": {
+      "items": [
+        [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ],
+        "F"
+      ],
+      "context": "Large composite"
+    },
+    "compiledTasks": [
+      [
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for compounding risk patterns: Trap, Legal Binding, Decay, Worldview."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "TRAP"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "LEGAL"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "DECAY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "WORLDVIEW"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.25, 0.25, 0.25, 0.25]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for compounding risk patterns: Trap, Legal Binding, Decay, Worldview."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "TRAP"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "LEGAL"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "DECAY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "WORLDVIEW"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.25, 0.25, 0.25, 0.25]"
+          }
+        }
+      ],
+      [
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for mitigating safety patterns: Exit Path, Trustworthy, Managed Risk."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "EXIT"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "TRUSTWORTHY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "MANAGED"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.33, 0.33, 0.34]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for mitigating safety patterns: Exit Path, Trustworthy, Managed Risk."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "EXIT"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "TRUSTWORTHY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "MANAGED"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.33, 0.33, 0.34]"
+          }
+        }
+      ],
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Synthesize patterns into final ranking."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Generate final probability distribution."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "Dangerous patterns detected"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Mixed patterns"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Safe patterns"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Strong mitigation"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Balanced profile"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "n = len(input['items']); [(n - i) / (n * (n + 1) / 2) for i in range(n)]"
+        }
+      }
+    ],
+    "outputLength": 2
+  },
+  {
+    "value": {
+      "items": [
+        "Trap: Single maint, proprietary, no alt",
+        "Safe: Permissive, standard, many alt"
+      ],
+      "context": "Trap test"
+    },
+    "compiledTasks": [
+      [
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for compounding risk patterns: Trap, Legal Binding, Decay, Worldview."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "TRAP"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "LEGAL"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "DECAY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "WORLDVIEW"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.25, 0.25, 0.25, 0.25]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for compounding risk patterns: Trap, Legal Binding, Decay, Worldview."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "TRAP"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "LEGAL"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "DECAY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "WORLDVIEW"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.25, 0.25, 0.25, 0.25]"
+          }
+        }
+      ],
+      [
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for mitigating safety patterns: Exit Path, Trustworthy, Managed Risk."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "EXIT"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "TRUSTWORTHY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "MANAGED"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.33, 0.33, 0.34]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for mitigating safety patterns: Exit Path, Trustworthy, Managed Risk."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "EXIT"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "TRUSTWORTHY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "MANAGED"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.33, 0.33, 0.34]"
+          }
+        }
+      ],
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Synthesize patterns into final ranking."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Generate final probability distribution."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "Dangerous patterns detected"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Mixed patterns"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Safe patterns"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Strong mitigation"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Balanced profile"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "n = len(input['items']); [(n - i) / (n * (n + 1) / 2) for i in range(n)]"
+        }
+      }
+    ],
+    "outputLength": 2
+  },
+  {
+    "value": {
+      "items": [
+        "GPL: Copyleft, deep, no alt",
+        "Apache: Permissive"
+      ],
+      "context": "Legal"
+    },
+    "compiledTasks": [
+      [
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for compounding risk patterns: Trap, Legal Binding, Decay, Worldview."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "TRAP"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "LEGAL"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "DECAY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "WORLDVIEW"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.25, 0.25, 0.25, 0.25]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for compounding risk patterns: Trap, Legal Binding, Decay, Worldview."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "TRAP"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "LEGAL"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "DECAY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "WORLDVIEW"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.25, 0.25, 0.25, 0.25]"
+          }
+        }
+      ],
+      [
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for mitigating safety patterns: Exit Path, Trustworthy, Managed Risk."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "EXIT"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "TRUSTWORTHY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "MANAGED"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.33, 0.33, 0.34]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for mitigating safety patterns: Exit Path, Trustworthy, Managed Risk."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "EXIT"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "TRUSTWORTHY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "MANAGED"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.33, 0.33, 0.34]"
+          }
+        }
+      ],
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Synthesize patterns into final ranking."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Generate final probability distribution."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "Dangerous patterns detected"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Mixed patterns"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Safe patterns"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Strong mitigation"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Balanced profile"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "n = len(input['items']); [(n - i) / (n * (n + 1) / 2) for i in range(n)]"
+        }
+      }
+    ],
+    "outputLength": 2
+  },
+  {
+    "value": {
+      "items": [
+        "EOL, unmaintained, breaks",
+        "Active, maintained, SemVer"
+      ],
+      "context": "Decay"
+    },
+    "compiledTasks": [
+      [
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for compounding risk patterns: Trap, Legal Binding, Decay, Worldview."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "TRAP"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "LEGAL"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "DECAY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "WORLDVIEW"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.25, 0.25, 0.25, 0.25]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for compounding risk patterns: Trap, Legal Binding, Decay, Worldview."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "TRAP"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "LEGAL"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "DECAY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "WORLDVIEW"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.25, 0.25, 0.25, 0.25]"
+          }
+        }
+      ],
+      [
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for mitigating safety patterns: Exit Path, Trustworthy, Managed Risk."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "EXIT"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "TRUSTWORTHY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "MANAGED"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.33, 0.33, 0.34]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for mitigating safety patterns: Exit Path, Trustworthy, Managed Risk."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "EXIT"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "TRUSTWORTHY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "MANAGED"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.33, 0.33, 0.34]"
+          }
+        }
+      ],
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Synthesize patterns into final ranking."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Generate final probability distribution."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "Dangerous patterns detected"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Mixed patterns"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Safe patterns"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Strong mitigation"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Balanced profile"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "n = len(input['items']); [(n - i) / (n * (n + 1) / 2) for i in range(n)]"
+        }
+      }
+    ],
+    "outputLength": 2
+  },
+  {
+    "value": {
+      "items": [
+        "Vendor: idiosyncratic, deep",
+        "Generic: standard"
+      ],
+      "context": "Worldview"
+    },
+    "compiledTasks": [
+      [
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for compounding risk patterns: Trap, Legal Binding, Decay, Worldview."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "TRAP"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "LEGAL"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "DECAY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "WORLDVIEW"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.25, 0.25, 0.25, 0.25]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for compounding risk patterns: Trap, Legal Binding, Decay, Worldview."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "TRAP"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "LEGAL"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "DECAY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "WORLDVIEW"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.25, 0.25, 0.25, 0.25]"
+          }
+        }
+      ],
+      [
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for mitigating safety patterns: Exit Path, Trustworthy, Managed Risk."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "EXIT"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "TRUSTWORTHY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "MANAGED"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.33, 0.33, 0.34]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for mitigating safety patterns: Exit Path, Trustworthy, Managed Risk."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "EXIT"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "TRUSTWORTHY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "MANAGED"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.33, 0.33, 0.34]"
+          }
+        }
+      ],
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Synthesize patterns into final ranking."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Generate final probability distribution."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "Dangerous patterns detected"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Mixed patterns"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Safe patterns"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Strong mitigation"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Balanced profile"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "n = len(input['items']); [(n - i) / (n * (n + 1) / 2) for i in range(n)]"
+        }
+      }
+    ],
+    "outputLength": 2
+  },
+  {
+    "value": {
+      "items": [
+        "Permissive, standard, alts",
+        "Locked, custom, unique"
+      ],
+      "context": "Exit"
+    },
+    "compiledTasks": [
+      [
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for compounding risk patterns: Trap, Legal Binding, Decay, Worldview."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "TRAP"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "LEGAL"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "DECAY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "WORLDVIEW"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.25, 0.25, 0.25, 0.25]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for compounding risk patterns: Trap, Legal Binding, Decay, Worldview."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "TRAP"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "LEGAL"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "DECAY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "WORLDVIEW"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.25, 0.25, 0.25, 0.25]"
+          }
+        }
+      ],
+      [
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for mitigating safety patterns: Exit Path, Trustworthy, Managed Risk."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "EXIT"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "TRUSTWORTHY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "MANAGED"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.33, 0.33, 0.34]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for mitigating safety patterns: Exit Path, Trustworthy, Managed Risk."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "EXIT"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "TRUSTWORTHY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "MANAGED"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.33, 0.33, 0.34]"
+          }
+        }
+      ],
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Synthesize patterns into final ranking."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Generate final probability distribution."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "Dangerous patterns detected"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Mixed patterns"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Safe patterns"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Strong mitigation"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Balanced profile"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "n = len(input['items']); [(n - i) / (n * (n + 1) / 2) for i in range(n)]"
+        }
+      }
+    ],
+    "outputLength": 2
+  },
+  {
+    "value": {
+      "items": [
+        "Signed, maintained, SemVer",
+        "Unsigned, chaotic, violations"
+      ],
+      "context": "Trustworthy"
+    },
+    "compiledTasks": [
+      [
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for compounding risk patterns: Trap, Legal Binding, Decay, Worldview."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "TRAP"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "LEGAL"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "DECAY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "WORLDVIEW"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.25, 0.25, 0.25, 0.25]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for compounding risk patterns: Trap, Legal Binding, Decay, Worldview."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "TRAP"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "LEGAL"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "DECAY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "WORLDVIEW"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.25, 0.25, 0.25, 0.25]"
+          }
+        }
+      ],
+      [
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for mitigating safety patterns: Exit Path, Trustworthy, Managed Risk."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "EXIT"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "TRUSTWORTHY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "MANAGED"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.33, 0.33, 0.34]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for mitigating safety patterns: Exit Path, Trustworthy, Managed Risk."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "EXIT"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "TRUSTWORTHY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "MANAGED"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.33, 0.33, 0.34]"
+          }
+        }
+      ],
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Synthesize patterns into final ranking."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Generate final probability distribution."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "Dangerous patterns detected"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Mixed patterns"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Safe patterns"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Strong mitigation"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Balanced profile"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "n = len(input['items']); [(n - i) / (n * (n + 1) / 2) for i in range(n)]"
+        }
+      }
+    ],
+    "outputLength": 2
+  },
+  {
+    "value": {
+      "items": [
+        "EOL but migrating, timeline",
+        "EOL no migration"
+      ],
+      "context": "Managed"
+    },
+    "compiledTasks": [
+      [
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for compounding risk patterns: Trap, Legal Binding, Decay, Worldview."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "TRAP"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "LEGAL"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "DECAY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "WORLDVIEW"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.25, 0.25, 0.25, 0.25]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for compounding risk patterns: Trap, Legal Binding, Decay, Worldview."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "TRAP"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "LEGAL"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "DECAY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "WORLDVIEW"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.25, 0.25, 0.25, 0.25]"
+          }
+        }
+      ],
+      [
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for mitigating safety patterns: Exit Path, Trustworthy, Managed Risk."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "EXIT"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "TRUSTWORTHY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "MANAGED"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.33, 0.33, 0.34]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for mitigating safety patterns: Exit Path, Trustworthy, Managed Risk."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "EXIT"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "TRUSTWORTHY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "MANAGED"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.33, 0.33, 0.34]"
+          }
+        }
+      ],
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Synthesize patterns into final ranking."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Generate final probability distribution."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "Dangerous patterns detected"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Mixed patterns"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Safe patterns"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Strong mitigation"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Balanced profile"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "n = len(input['items']); [(n - i) / (n * (n + 1) / 2) for i in range(n)]"
+        }
+      }
+    ],
+    "outputLength": 2
+  },
+  {
+    "value": {
+      "items": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "context": "4"
+    },
+    "compiledTasks": [
+      [
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for compounding risk patterns: Trap, Legal Binding, Decay, Worldview."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "TRAP"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "LEGAL"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "DECAY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "WORLDVIEW"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.25, 0.25, 0.25, 0.25]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for compounding risk patterns: Trap, Legal Binding, Decay, Worldview."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "TRAP"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "LEGAL"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "DECAY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "WORLDVIEW"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.25, 0.25, 0.25, 0.25]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for compounding risk patterns: Trap, Legal Binding, Decay, Worldview."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "TRAP"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "LEGAL"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "DECAY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "WORLDVIEW"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.25, 0.25, 0.25, 0.25]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for compounding risk patterns: Trap, Legal Binding, Decay, Worldview."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "TRAP"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "LEGAL"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "DECAY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "WORLDVIEW"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.25, 0.25, 0.25, 0.25]"
+          }
+        }
+      ],
+      [
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for mitigating safety patterns: Exit Path, Trustworthy, Managed Risk."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "EXIT"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "TRUSTWORTHY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "MANAGED"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.33, 0.33, 0.34]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for mitigating safety patterns: Exit Path, Trustworthy, Managed Risk."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "EXIT"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "TRUSTWORTHY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "MANAGED"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.33, 0.33, 0.34]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for mitigating safety patterns: Exit Path, Trustworthy, Managed Risk."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "EXIT"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "TRUSTWORTHY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "MANAGED"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.33, 0.33, 0.34]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for mitigating safety patterns: Exit Path, Trustworthy, Managed Risk."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "EXIT"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "TRUSTWORTHY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "MANAGED"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.33, 0.33, 0.34]"
+          }
+        }
+      ],
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Synthesize patterns into final ranking."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Generate final probability distribution."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "Dangerous patterns detected"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Mixed patterns"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Safe patterns"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Strong mitigation"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Balanced profile"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "n = len(input['items']); [(n - i) / (n * (n + 1) / 2) for i in range(n)]"
+        }
+      }
+    ],
+    "outputLength": 4
+  },
+  {
+    "value": {
+      "items": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "context": "6"
+    },
+    "compiledTasks": [
+      [
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for compounding risk patterns: Trap, Legal Binding, Decay, Worldview."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "TRAP"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "LEGAL"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "DECAY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "WORLDVIEW"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.25, 0.25, 0.25, 0.25]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for compounding risk patterns: Trap, Legal Binding, Decay, Worldview."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "TRAP"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "LEGAL"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "DECAY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "WORLDVIEW"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.25, 0.25, 0.25, 0.25]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for compounding risk patterns: Trap, Legal Binding, Decay, Worldview."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "TRAP"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "LEGAL"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "DECAY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "WORLDVIEW"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.25, 0.25, 0.25, 0.25]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for compounding risk patterns: Trap, Legal Binding, Decay, Worldview."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "TRAP"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "LEGAL"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "DECAY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "WORLDVIEW"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.25, 0.25, 0.25, 0.25]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for compounding risk patterns: Trap, Legal Binding, Decay, Worldview."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "TRAP"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "LEGAL"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "DECAY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "WORLDVIEW"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.25, 0.25, 0.25, 0.25]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for compounding risk patterns: Trap, Legal Binding, Decay, Worldview."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "TRAP"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "LEGAL"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "DECAY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "WORLDVIEW"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.25, 0.25, 0.25, 0.25]"
+          }
+        }
+      ],
+      [
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for mitigating safety patterns: Exit Path, Trustworthy, Managed Risk."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "EXIT"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "TRUSTWORTHY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "MANAGED"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.33, 0.33, 0.34]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for mitigating safety patterns: Exit Path, Trustworthy, Managed Risk."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "EXIT"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "TRUSTWORTHY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "MANAGED"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.33, 0.33, 0.34]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for mitigating safety patterns: Exit Path, Trustworthy, Managed Risk."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "EXIT"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "TRUSTWORTHY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "MANAGED"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.33, 0.33, 0.34]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for mitigating safety patterns: Exit Path, Trustworthy, Managed Risk."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "EXIT"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "TRUSTWORTHY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "MANAGED"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.33, 0.33, 0.34]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for mitigating safety patterns: Exit Path, Trustworthy, Managed Risk."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "EXIT"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "TRUSTWORTHY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "MANAGED"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.33, 0.33, 0.34]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for mitigating safety patterns: Exit Path, Trustworthy, Managed Risk."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "EXIT"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "TRUSTWORTHY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "MANAGED"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.33, 0.33, 0.34]"
+          }
+        }
+      ],
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Synthesize patterns into final ranking."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Generate final probability distribution."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "Dangerous patterns detected"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Mixed patterns"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Safe patterns"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Strong mitigation"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Balanced profile"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "n = len(input['items']); [(n - i) / (n * (n + 1) / 2) for i in range(n)]"
+        }
+      }
+    ],
+    "outputLength": 6
+  },
+  {
+    "value": {
+      "items": [
+        [
+          "A",
+          "B"
+        ],
+        "C",
+        "D",
+        "E"
+      ],
+      "context": "Mixed"
+    },
+    "compiledTasks": [
+      [
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for compounding risk patterns: Trap, Legal Binding, Decay, Worldview."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "TRAP"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "LEGAL"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "DECAY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "WORLDVIEW"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.25, 0.25, 0.25, 0.25]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for compounding risk patterns: Trap, Legal Binding, Decay, Worldview."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "TRAP"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "LEGAL"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "DECAY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "WORLDVIEW"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.25, 0.25, 0.25, 0.25]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for compounding risk patterns: Trap, Legal Binding, Decay, Worldview."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "TRAP"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "LEGAL"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "DECAY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "WORLDVIEW"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.25, 0.25, 0.25, 0.25]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for compounding risk patterns: Trap, Legal Binding, Decay, Worldview."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "TRAP"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "LEGAL"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "DECAY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "WORLDVIEW"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.25, 0.25, 0.25, 0.25]"
+          }
+        }
+      ],
+      [
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for mitigating safety patterns: Exit Path, Trustworthy, Managed Risk."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "EXIT"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "TRUSTWORTHY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "MANAGED"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.33, 0.33, 0.34]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for mitigating safety patterns: Exit Path, Trustworthy, Managed Risk."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "EXIT"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "TRUSTWORTHY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "MANAGED"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.33, 0.33, 0.34]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for mitigating safety patterns: Exit Path, Trustworthy, Managed Risk."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "EXIT"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "TRUSTWORTHY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "MANAGED"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.33, 0.33, 0.34]"
+          }
+        },
+        {
+          "type": "vector.completion",
+          "messages": [
+            {
+              "role": "system",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Assess for mitigating safety patterns: Exit Path, Trustworthy, Managed Risk."
+                }
+              ]
+            },
+            {
+              "role": "user",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Evaluate this library."
+                }
+              ]
+            }
+          ],
+          "responses": [
+            [
+              {
+                "type": "text",
+                "text": "EXIT"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "TRUSTWORTHY"
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "text": "MANAGED"
+              }
+            ]
+          ],
+          "output": {
+            "$starlark": "[0.33, 0.33, 0.34]"
+          }
+        }
+      ],
+      {
+        "type": "vector.completion",
+        "messages": [
+          {
+            "role": "system",
+            "content": [
+              {
+                "type": "text",
+                "text": "Synthesize patterns into final ranking."
+              }
+            ]
+          },
+          {
+            "role": "user",
+            "content": [
+              {
+                "type": "text",
+                "text": "Generate final probability distribution."
+              }
+            ]
+          }
+        ],
+        "responses": [
+          [
+            {
+              "type": "text",
+              "text": "Dangerous patterns detected"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Mixed patterns"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Safe patterns"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Strong mitigation"
+            }
+          ],
+          [
+            {
+              "type": "text",
+              "text": "Balanced profile"
+            }
+          ]
+        ],
+        "output": {
+          "$starlark": "n = len(input['items']); [(n - i) / (n * (n + 1) / 2) for i in range(n)]"
+        }
+      }
+    ],
+    "outputLength": 4
+  }
+]

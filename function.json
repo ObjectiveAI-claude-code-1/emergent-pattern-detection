@@ -1,0 +1,214 @@
+{
+  "type": "vector.function",
+  "description": "Identifies compounding risk patterns and mitigating safety patterns in candidate software libraries. Produces a probability distribution ranking libraries by pattern-based risk assessment. Detects dangerous emergent patterns (Trap, Legal Binding, Decay, Worldview) that arise from interaction of multiple risk dimensions, and reassuring patterns (Exit Path, Trustworthy, Managed Risk) that provide safety. Scores reflect whether libraries exhibit fewer/weaker compounding patterns and stronger mitigating patterns.",
+  "input_schema": {
+    "type": "object",
+    "description": "Input for emergent pattern detection in software library dependencies.",
+    "properties": {
+      "items": {
+        "type": "array",
+        "description": "Array of candidate libraries (text descriptions or composites of descriptions).",
+        "minItems": 2,
+        "items": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      },
+      "context": {
+        "type": "string",
+        "description": "Project context describing how libraries will be used."
+      }
+    },
+    "required": [
+      "items",
+      "context"
+    ]
+  },
+  "input_maps": [
+    {
+      "$starlark": "input['items']"
+    },
+    {
+      "$starlark": "input['items']"
+    }
+  ],
+  "tasks": [
+    {
+      "type": "vector.completion",
+      "map": 0,
+      "messages": [
+        {
+          "role": "system",
+          "content": [
+            {
+              "type": "text",
+              "text": "Assess for compounding risk patterns: Trap, Legal Binding, Decay, Worldview."
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "Evaluate this library."
+            }
+          ]
+        }
+      ],
+      "responses": [
+        [
+          {
+            "type": "text",
+            "text": "TRAP"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "LEGAL"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "DECAY"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "WORLDVIEW"
+          }
+        ]
+      ],
+      "output": {
+        "$starlark": "[0.25, 0.25, 0.25, 0.25]"
+      }
+    },
+    {
+      "type": "vector.completion",
+      "map": 1,
+      "messages": [
+        {
+          "role": "system",
+          "content": [
+            {
+              "type": "text",
+              "text": "Assess for mitigating safety patterns: Exit Path, Trustworthy, Managed Risk."
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "Evaluate this library."
+            }
+          ]
+        }
+      ],
+      "responses": [
+        [
+          {
+            "type": "text",
+            "text": "EXIT"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "TRUSTWORTHY"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "MANAGED"
+          }
+        ]
+      ],
+      "output": {
+        "$starlark": "[0.33, 0.33, 0.34]"
+      }
+    },
+    {
+      "type": "vector.completion",
+      "messages": [
+        {
+          "role": "system",
+          "content": [
+            {
+              "type": "text",
+              "text": "Synthesize patterns into final ranking."
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "Generate final probability distribution."
+            }
+          ]
+        }
+      ],
+      "responses": [
+        [
+          {
+            "type": "text",
+            "text": "Dangerous patterns detected"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Mixed patterns"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Safe patterns"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Strong mitigation"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "text": "Balanced profile"
+          }
+        ]
+      ],
+      "output": {
+        "$starlark": "n = len(input['items']); [(n - i) / (n * (n + 1) / 2) for i in range(n)]"
+      }
+    }
+  ],
+  "output_length": {
+    "$starlark": "len(input['items'])"
+  },
+  "input_split": {
+    "$starlark": "[{'items': [item], 'context': input['context']} for item in input['items']]"
+  },
+  "input_merge": {
+    "$starlark": "{'items': [sub['items'][0] for sub in input], 'context': input[0]['context']}"
+  }
+}
