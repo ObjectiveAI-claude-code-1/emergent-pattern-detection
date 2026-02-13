@@ -1,6 +1,6 @@
 {
   "type": "vector.function",
-  "description": "Identifies compounding risk patterns and mitigating safety patterns in candidate software libraries. Produces a probability distribution ranking libraries by pattern-based risk assessment. Detects dangerous emergent patterns (Trap, Legal Binding, Decay, Worldview) that arise from interaction of multiple risk dimensions, and reassuring patterns (Exit Path, Trustworthy, Managed Risk) that provide safety. Scores reflect whether libraries exhibit fewer/weaker compounding patterns and stronger mitigating patterns.",
+  "description": "Identifies compounding risk patterns and mitigating safety patterns in software libraries. Produces probability distribution ranking libraries by pattern-based risk assessment. Detects dangerous emergent patterns (Trap, Legal Binding, Decay, Worldview) and reassuring patterns (Exit Path, Trustworthy, Managed Risk).",
   "input_schema": {
     "type": "object",
     "description": "Input for emergent pattern detection in software library dependencies.",
